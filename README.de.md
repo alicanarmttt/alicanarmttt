@@ -14,9 +14,13 @@
 
 - 💻  Mein Weg in die Programmierung begann mit der Spieleentwicklung in Unity und C#; danach habe ich mein technisches Fundament mit .NET- und Windows-Forms-Projekten gefestigt.
 
-- 🚀 Derzeit entwickle ich mich als Full-Stack-Entwickler weiter und setze aktiv Projekte im React-, React-Native- und Node.js-Ökosystem um. Ich liefere End-to-End-Lösungen für Web und Mobile mit MSSQL/Postgre-Datenbankarchitektur, Redux für das State-Management und GitHub Actions für CI/CD-Pipelines.
+- 🚀 Derzeit entwickle ich mich als Full-Stack-Entwickler weiter und setze aktiv Projekte im React-, React-Native- und Node.js-Ökosystem um. Ich liefere End-to-End-Lösungen für Web und Mobile mit MSSQL/Postgre-Datenbankarchitektur, Redux und Zustand für das State-Management und GitHub Actions für CI/CD-Pipelines.
 
-- 🌱 Ich vertiefe meine Architekturkenntnisse im modernen JavaScript-Stack und baue skalierbare Anwendungen.
+- 🌞 In meinem neuesten Projekt, Agri-PV Optimizer, habe ich die Simulations-Engine mit Python (FastAPI, pvlib, PCSE/WOFOST), den Server mit Node.js (Express, Socket.io, Zod, JWT) und die Oberfläche mit React (Vite, Zustand, Recharts, Tailwind) entwickelt, abgesichert durch pytest- und Vitest-Tests.
+
+- 🤖 KI-Codierassistenten setze ich kontrolliert ein: mit Agenten in getrennten Rollen, Code-Reviews und automatisierten Tests.
+
+- 🌱 Ich vertiefe meine Architekturkenntnisse im modernen JavaScript-Stack und in Python und baue skalierbare Anwendungen.
 
 - 📫 So erreichen Sie mich: **alicanarmtt@gmail.com**
 <h3>Mein neues Projekt: Agri-PV Optimizer</h3>
@@ -30,7 +34,7 @@
 <br>
 <p align="center">
   <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=de">
-    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="500" alt="Agri-PV Optimizer: Pflanzen und Energie" />
+    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="100%" alt="Agri-PV Optimizer: Pflanzen und Energie" />
   </a>
 </p>
 <br>
@@ -45,7 +49,7 @@
 <br>
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.alican.barmenroulette&pcampaignid=web_share">
-    <img src="https://github.com/alicanarmttt/Cocktail-App-Backend/blob/main/Cocktail-App/docs/banner.png" width="500" alt="Cocktail Roulette Banner" />
+    <img src="https://raw.githubusercontent.com/alicanarmttt/alicanarmttt/main/assets/cocktail-banner.png" width="100%" alt="Cocktail Roulette Banner" />
   </a>
 </p>
 <br>
