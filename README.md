@@ -1,20 +1,39 @@
+<p align="center">
+  <strong>Türkçe</strong> · <a href="https://github.com/alicanarmttt/alicanarmttt/blob/main/README.en.md">English</a> · <a href="https://github.com/alicanarmttt/alicanarmttt/blob/main/README.de.md">Deutsch</a>
+</p>
+
 
 <p align="center">
   <img src="https://github.com/alicanarmttt/alicanarmttt/assets/131194727/f3f99c6e-e700-44bb-941e-c84a3b4d5270" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Alican Armut</h1>
-<h3 align="center">A Passionate Developer From Turkey</h3>
+<h1 align="center">Merhaba 👋, ben Alican Armut</h1>
+<h3 align="center">Türkiye'den Tutkulu Bir Geliştirici</h3>
 
- - 👋 Hello! I am a Computer Engineering graduate from Manisa Celal Bayar University.
+ - 👋 Merhaba! Manisa Celal Bayar Üniversitesi Bilgisayar Mühendisliği mezunuyum.
 
-- 💻  My coding journey began with game development using Unity and C#; I later solidified my technical foundation with .NET and Windows Forms projects. 
+- 💻  Kodlama yolculuğum Unity ve C# ile oyun geliştirerek başladı; ardından .NET ve Windows Forms projeleriyle teknik temelimi sağlamlaştırdım.
 
-- 🚀 Currently, I am advancing as a Full-Stack Developer, actively building projects within the React, React Native, and Node.js ecosystems. I deliver end-to-end solutions for both web and mobile by integrating MSSQL/Postgre database architecture, Redux for state management, and GitHub Actions for CI/CD pipelines.
+- 🚀 Şu anda Full-Stack Geliştirici olarak ilerliyor, React, React Native ve Node.js ekosistemlerinde aktif olarak proje geliştiriyorum. MSSQL/Postgre veritabanı mimarisi, durum yönetimi için Redux ve CI/CD süreçleri için GitHub Actions kullanarak web ve mobilde uçtan uca çözümler sunuyorum.
 
-- 🌱 I am dedicated to deepening my architectural expertise in the modern JavaScript stack and building scalable applications.
+- 🌱 Modern JavaScript yığınında mimari uzmanlığımı derinleştirmeye ve ölçeklenebilir uygulamalar geliştirmeye odaklanıyorum.
 
-- 📫 How to reach me **alicanarmtt@gmail.com**
+- 📫 Bana ulaşmak için **alicanarmtt@gmail.com**
+<h3>Yeni Projem: Agri-PV Optimizer</h3>
+<p>
+  Aynı tarlada hem ürün hem elektrik üreten Agri-PV sistemleri için baştan sona tek başıma geliştirdiğim karar motoru ve simülasyon yazılımı. Gerçek konum, gerçek hava ve saatlik elektrik fiyatıyla çalışır; panelin her saat hangi açıda duracağına bitkinin ihtiyacını ve elektriğin değerini birlikte tartarak karar verir. Mimarisinde <strong>Python (FastAPI, pvlib, PCSE/WOFOST), Node.js ve React</strong> birlikte kurgulanmıştır; 1.200'ü aşkın otomatik testle korunur. Proje Ar-Ge aşamasındadır: sonuçlar simülasyona dayanır, sahada henüz denenmemiştir.
+</p>
+<p>
+  <strong>Tanıtım Sitesi:</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=tr">Agri-PV Optimizer Web Sitesi</a><br>
+  <strong>Proje Showcase ve Detayları:</strong> <a href="https://github.com/alicanarmttt/agri-pv-showcase/blob/main/README.tr.md">Agri-PV Optimizer GitHub Repo</a>
+</p>
+<br>
+<p align="center">
+  <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=tr">
+    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="500" alt="Agri-PV Optimizer: Hem ekin, hem enerji" />
+  </a>
+</p>
+<br>
 <h3>Google Play Store'da Yayında Olan Projem: Kokteyl Çarkı (Cocktail Roulette)</h3>
 <p>
   Uçtan uca ürün geliştirme ve yayınlama süreçlerini deneyimlemek amacıyla sıfırdan tasarlayıp mağaza standartlarında canlıya aldığım mobil uygulamam. Mimarisinde <strong>React Native, Expo, Node.js, Redux Toolkit, Supabase ve Firebase</strong> entegre bir şekilde kurgulanmıştır. Süreç içerisinde veritabanı altyapısı MSSQL'den PostgreSQL'e taşınmış, kapalı test aşamaları ve çoklu dil optimizasyonları bizzat yönetilerek global mağaza erişimine açılmıştır.
@@ -41,15 +60,14 @@
 <br> 
 Birkaç deneme sonrası Azure Altyapısı aktif duruma geçecektir.
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Bana Ulaşın:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/alican armut" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alican armut" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/alicanarmut/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alican armut" height="30" width="40" /></a>
 <a href="https://instagram.com/alicanarmt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alicanarmt" height="30" width="40" /></a>
 </p>
->
 
 <div align="center">
-  <h3>Languages and Tools</h3>
+  <h3>Diller ve Araçlar</h3>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
