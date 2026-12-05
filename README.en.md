@@ -28,15 +28,17 @@
   A decision engine and simulation software I built end to end for Agri-PV systems, where the same field produces both crops and electricity. It works with a real location, real weather and hourly electricity prices, and decides the panel angle every hour by weighing what the crop needs against what the electricity is worth. It is built with <strong>Python (FastAPI, pvlib, PCSE/WOFOST), Node.js and React</strong> and covered by more than 1,200 automated tests. The project is in the R&D stage: results come from simulation and have not been field-tested yet.
 </p>
 <p>
+  <strong>Overview Video (01:08, TR):</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">Watch 1-Minute Technical Overview Video</a><br>
   <strong>Project Website:</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=en">Agri-PV Optimizer Website</a><br>
   <strong>Project Showcase and Details:</strong> <a href="https://github.com/alicanarmttt/agri-pv-showcase">Agri-PV Optimizer GitHub Repo</a>
 </p>
 <br>
 <p align="center">
-  <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=en">
-    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="100%" alt="Agri-PV Optimizer: Both crops and energy" />
+  <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">
+    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/video-poster.jpg" width="100%" alt="Agri-PV Optimizer — Watch 1-Minute Technical Overview Video" />
   </a>
 </p>
+<p align="center"><sub>Click to watch (01:08 · Turkish voiceover).</sub></p>
 <br>
 <h3>My Project Live on Google Play: Cocktail Roulette (Kokteyl Çarkı)</h3>
 <p>

@@ -28,15 +28,17 @@
   Eine von mir vollständig selbst entwickelte Entscheidungs-Engine und Simulationssoftware für Agri-PV-Anlagen, bei denen dasselbe Feld Pflanzen und Strom liefert. Sie arbeitet mit realem Standort, realem Wetter und stündlichen Strompreisen und legt jede Stunde den Modulwinkel fest, indem sie den Bedarf der Pflanze gegen den Wert des Stroms abwägt. Umgesetzt mit <strong>Python (FastAPI, pvlib, PCSE/WOFOST), Node.js und React</strong> und durch mehr als 1.200 automatisierte Tests abgesichert. Das Projekt befindet sich in der Forschungs- und Entwicklungsphase: Die Ergebnisse stammen aus Simulationen und wurden noch nicht im Feld erprobt.
 </p>
 <p>
+  <strong>Überblicksvideo (01:08, TR):</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">1-Minuten-Techniküberblick ansehen</a><br>
   <strong>Projektwebsite:</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=de">Website von Agri-PV Optimizer</a><br>
   <strong>Projekt-Showcase und Details:</strong> <a href="https://github.com/alicanarmttt/agri-pv-showcase/blob/main/README.de.md">Agri-PV Optimizer GitHub-Repository</a>
 </p>
 <br>
 <p align="center">
-  <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=de">
-    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="100%" alt="Agri-PV Optimizer: Pflanzen und Energie" />
+  <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">
+    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/video-poster.jpg" width="100%" alt="Agri-PV Optimizer — 1-Minuten-Techniküberblick ansehen" />
   </a>
 </p>
+<p align="center"><sub>Zum Abspielen anklicken (01:08 · türkische Sprachausgabe).</sub></p>
 <br>
 <h3>Mein Projekt im Google Play Store: Cocktail Roulette (Kokteyl Çarkı)</h3>
 <p>

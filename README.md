@@ -28,15 +28,17 @@
   Aynı tarlada hem ürün hem elektrik üreten Agri-PV sistemleri için baştan sona tek başıma geliştirdiğim karar motoru ve simülasyon yazılımı. Gerçek konum, gerçek hava ve saatlik elektrik fiyatıyla çalışır; panelin her saat hangi açıda duracağına bitkinin ihtiyacını ve elektriğin değerini birlikte tartarak karar verir. Mimarisinde <strong>Python (FastAPI, pvlib, PCSE/WOFOST), Node.js ve React</strong> birlikte kurgulanmıştır; 1.200'ü aşkın otomatik testle korunur. Proje Ar-Ge aşamasındadır: sonuçlar simülasyona dayanır, sahada henüz denenmemiştir.
 </p>
 <p>
+  <strong>Tanıtım Videosu (01:08):</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">1 Dakikalık Teknik Tanıtım Videosunu İzle</a><br>
   <strong>Tanıtım Sitesi:</strong> <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=tr">Agri-PV Optimizer Web Sitesi</a><br>
   <strong>Proje Showcase ve Detayları:</strong> <a href="https://github.com/alicanarmttt/agri-pv-showcase/blob/main/README.tr.md">Agri-PV Optimizer GitHub Repo</a>
 </p>
 <br>
 <p align="center">
-  <a href="https://alicanarmttt.github.io/agri-pv-showcase/?lang=tr">
-    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/og-card.jpg" width="100%" alt="Agri-PV Optimizer: Hem ekin, hem enerji" />
+  <a href="https://alicanarmttt.github.io/agri-pv-showcase/video.html">
+    <img src="https://raw.githubusercontent.com/alicanarmttt/agri-pv-showcase/main/assets/video-poster.jpg" width="100%" alt="Agri-PV Optimizer — 1 Dakikalık Teknik Tanıtım Videosunu İzle" />
   </a>
 </p>
+<p align="center"><sub>Oynatmak için görsele tıklayın (01:08 · Türkçe seslendirme).</sub></p>
 <br>
 <h3>Google Play Store'da Yayında Olan Projem: Kokteyl Çarkı (Cocktail Roulette)</h3>
 <p>
