@@ -50,10 +50,11 @@
 </p>
 <br>
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.alican.barmenroulette&pcampaignid=web_share">
-    <img src="https://raw.githubusercontent.com/alicanarmttt/alicanarmttt/main/assets/cocktail-banner.png" width="100%" alt="Cocktail Roulette Banner" />
+  <a href="https://alicanarmttt.github.io/cocktail-roulette/video.html">
+    <img src="https://raw.githubusercontent.com/alicanarmttt/Cocktail-Roulette-Showcase/main/docs/video-poster.jpg" width="100%" alt="Cocktail Roulette — Watch the Promo Video" />
   </a>
 </p>
+<p align="center"><sub>Click to watch (00:29 · Turkish voiceover).</sub></p>
 <br>
 <br>
 <h3>Live link of my React-Fitness project:</h3> https://fitness-app-frontend-nu.vercel.app/
